@@ -1,0 +1,101 @@
+body{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0e0d0d;
+}
+header{
+    height: 70px;
+    background-color: #0c0d0e;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.button{
+    padding: 10px;
+}
+
+.headerone{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    height: 40px;
+    margin-left: 10px;
+    width: 200px;
+}
+.inputs{
+    width: 250px;
+    height: 30px;
+    border: 1px solid #757575 ;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 10px;
+}
+span{
+    color: white;
+    font-weight: bold;
+}
+input{
+    border: none;
+    background-color:#757575 ;
+    outline: 0px;
+    width: 120px;
+    flex: 1;
+    background: none;
+}
+.inputs svg{
+    margin-left: 2px;
+    fill:#757575;
+}
+a svg{
+     border: 1px solid  #757575;
+    height: 23px;
+    width: 30px;
+    background-color :darkgray ;
+    padding: 2px;
+}
+.headertwo{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+#global-copilot-menu-button{
+    padding: 3px;
+    height: 29px;
+}
+#global-create-menu-anchor{
+    padding: 3px;
+    height: 29px;
+}
+.avatarcircle{
+    border-radius: 50%;
+}
+
+
+@media (max-width:375px) {
+    .inputs{
+        display: none;
+    }
+ input{
+    display: none;
+ }
+#global-create-menu-anchor {
+    display: none;
+ }
+ #global-copilot-menu-button{
+    display: none;
+ }
+ #icon-button-d3278ca0-577e-489f-a8de-50fe6c21af75{
+    display: none;
+ }
+ #icon-button-dee2c67a-6139-4ca5-aae6-f9e561cd646b{
+    display: none;
+ }
+}
+.logo svg{
+    background-color:rgb(243, 240, 240);
+}
+hr{
+    border: 1px solid #757575;
+}
